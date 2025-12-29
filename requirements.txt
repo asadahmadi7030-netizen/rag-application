@@ -1,0 +1,7 @@
+gradio
+numpy
+pandas
+requests
+sentence-transformers
+groq
+faiss-cpu
